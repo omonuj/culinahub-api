@@ -1,11 +1,10 @@
-# Recipe API App
+# CulinaHub
 
-[![CI/CD](https://github.com/omonuj/recipe-api-app/actions/workflows/ci-cd.yml/badge.svg)](https://github.com/omonuj/recipe-api-app/actions/workflows/ci-cd.yml)
+[![CI/CD](https://github.com/omonuj/culinahub-api/actions/workflows/ci-cd.yml/badge.svg)](https://github.com/omonuj/culinahub-api/actions/workflows/ci-cd.yml)
 
-A RESTful API for managing recipes, built with **Django** and the **Django REST
-Framework**. Authenticated users can create and manage their own recipes,
-including the tags and ingredients that describe them, and upload an image for
-each recipe.
+CulinaHub is a recipe management API built with **Django** and the **Django REST
+Framework**. Authenticated users can manage their own recipes, organize them
+with tags and ingredients, and upload a photo for each recipe.
 
 The project runs entirely in Docker, uses **PostgreSQL** for persistence, ships
 with a full **unit-test suite**, and enforces style with **flake8**.
@@ -63,7 +62,7 @@ with a full **unit-test suite**, and enforces style with **flake8**.
 | Image handling   | Pillow 10                           |
 | Containerisation | Docker & Docker Compose             |
 | Linting          | flake8 7                            |
-| CI               | Travis CI (`.travis.yml`)           |
+| CI               | GitHub Actions                      |
 
 > **Note on dependencies:** the original project targeted Django 2.1 / Python
 > 3.6–3.7, all of which are end-of-life. The stack has been upgraded to the
@@ -75,7 +74,7 @@ with a full **unit-test suite**, and enforces style with **flake8**.
 ## Project Structure
 
 ```
-recipe-api-app/
+culinahub-api/
 ├── app/
 │   ├── app/                  # Django project (settings, root URLs, WSGI)
 │   ├── core/                 # Shared models, admin, migrations, mgmt commands
@@ -106,7 +105,7 @@ recipe-api-app/
 
 ```bash
 git clone <repository-url>
-cd recipe-api-app
+cd culinahub-api
 ```
 
 ### 2. Build the image
@@ -325,7 +324,7 @@ the Vercel dashboard; Vercel builds a preview for every PR and deploys `master`
 to production automatically. No secrets needed — the `deploy` job stays skipped.
 
 **Option B — Deploy from GitHub Actions.** Add three
-[repository secrets](https://github.com/omonuj/recipe-api-app/settings/secrets/actions)
+[repository secrets](https://github.com/omonuj/culinahub-api/settings/secrets/actions)
 (Settings → Secrets and variables → Actions):
 
 | Secret              | Where to find it                                       |
