@@ -1,5 +1,5 @@
 FROM python:3.11-alpine
-LABEL maintainer="Recipe API App"
+LABEL org.opencontainers.image.title="CulinaHub API"
 
 ENV PYTHONUNBUFFERED 1
 

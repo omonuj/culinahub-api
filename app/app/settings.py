@@ -68,7 +68,7 @@ REST_FRAMEWORK = {
 }
 
 SPECTACULAR_SETTINGS = {
-    'TITLE': 'Recipe API',
+    'TITLE': 'CulinaHub API',
     'DESCRIPTION': 'API for creating and managing recipes, tags, '
                    'ingredients, and recipe images.',
     'VERSION': '1.0.0',
